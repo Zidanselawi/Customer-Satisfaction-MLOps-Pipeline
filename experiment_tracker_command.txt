@@ -1,0 +1,21 @@
+zenml integration install mlflow
+
+zenml stack describe
+
+zenml experiment-tracker register mlflow_tracker_customer --flavor=mlflow
+
+zenml stack describe
+
+zenml model-deployer register mlflow_customer --flavor=mlflow
+
+zenml stack register mlflow_stack_customer -a default -o default -d mlflow_customer -e mlflow_tracker_customer --set
+
+zenml stack describe
+
+
+
+## now to see mlflow dashboard
+
+print(Client().active_stack.experiment_tracker.get_tracking_uri())## put this line in run_pipeline.py after run it you will see path
+
+mlflow ui --backend-store-uri "path" --port 5000
