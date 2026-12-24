@@ -82,7 +82,7 @@ source .venv/bin/activate
 ### 3. Install dependencies
 
 ```bash
-pip install pandas numpy scikit-learn zenml mlflow fastapi "uvicorn[standard]" pydantic typing-extensions
+pip install -r requirements.txt
 ```
 
 Install the ZenML MLflow integration:
@@ -91,7 +91,7 @@ Install the ZenML MLflow integration:
 zenml integration install mlflow
 ```
 
-> For a reproducible setup, dependency versions should be pinned in a project requirements file. This repository does not currently include a `requirements.txt`.
+The project dependencies are listed in `requirements.txt`.
 
 ## Run the Training Pipeline
 
