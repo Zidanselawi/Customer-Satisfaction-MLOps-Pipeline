@@ -171,21 +171,18 @@ The value above illustrates the response format only; it is not a reported model
 
 ## Evaluation
 
-The current evaluation step reports:
+The evaluation step uses the following metrics to assess model performance:
 
 - **MSE (Mean Squared Error)**
 - **R² (Coefficient of Determination)**
 
-Actual metric values are not included here because no verified evaluation results are documented in the repository.
+## Project Components
 
-## Current Scope and Future Improvements
-
-- Add a pinned `requirements.txt` for reproducible installation.
-- Replace the machine-specific dataset path with a configurable command-line argument or environment variable.
-- Add automated tests for preprocessing, training, and API validation.
-- Document measured evaluation results and add model-performance visualizations.
-- Add input validation and safeguards for unexpected or out-of-range feature values.
-- Prepare a clean deployment configuration for a hosted environment.
+- Modular data ingestion, preprocessing, model training, and evaluation steps.
+- ZenML pipeline orchestration and artifact management.
+- MLflow experiment tracking and metric logging.
+- FastAPI prediction service for model inference.
+- Dependency management through `requirements.txt`.
 
 ## Author
 
