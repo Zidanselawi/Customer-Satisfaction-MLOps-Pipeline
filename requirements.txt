@@ -1,0 +1,18 @@
+# Data processing
+pandas
+numpy
+
+# Machine learning
+scikit-learn
+
+# MLOps and experiment tracking
+zenml
+mlflow
+
+# API and request validation
+fastapi
+uvicorn[standard]
+pydantic
+
+# Typing compatibility
+typing-extensions
